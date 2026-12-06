@@ -85,11 +85,12 @@ export function LeadCaptureCta() {
             <input
               id="lead-name"
               type="text"
+              autoComplete="name"
               required
               value={name}
               onChange={(e) => setName(e.target.value)}
               placeholder="e.g. Sarah Jenkins"
-              className="w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] placeholder:text-[var(--theme-muted)]/60 focus:border-[var(--theme-accent)] focus:outline-none"
+              className="w-full min-h-[44px] rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2.5 text-sm text-[var(--theme-text)] placeholder:text-[var(--theme-muted)]/60 focus:border-[var(--theme-accent)] focus:outline-none"
             />
           </div>
 
@@ -103,11 +104,13 @@ export function LeadCaptureCta() {
             <input
               id="lead-contact"
               type="text"
+              autoComplete="tel"
+              inputMode="tel"
               required
               value={contact}
               onChange={(e) => setContact(e.target.value)}
               placeholder="+44 7700 900000 or name@email.com"
-              className="w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] placeholder:text-[var(--theme-muted)]/60 focus:border-[var(--theme-accent)] focus:outline-none"
+              className="w-full min-h-[44px] rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2.5 text-sm text-[var(--theme-text)] placeholder:text-[var(--theme-muted)]/60 focus:border-[var(--theme-accent)] focus:outline-none"
             />
           </div>
 
@@ -122,7 +125,7 @@ export function LeadCaptureCta() {
               id="lead-city"
               value={city}
               onChange={(e) => setCity(e.target.value)}
-              className="w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] focus:border-[var(--theme-accent)] focus:outline-none"
+              className="w-full min-h-[44px] rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2.5 text-sm text-[var(--theme-text)] focus:border-[var(--theme-accent)] focus:outline-none"
             >
               {areaServed.map((area) => (
                 <option key={area} value={area}>
@@ -146,18 +149,18 @@ export function LeadCaptureCta() {
               value={details}
               onChange={(e) => setDetails(e.target.value)}
               placeholder="e.g. €650k villa, adult child, UK resident"
-              className="w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] placeholder:text-[var(--theme-muted)]/60 focus:border-[var(--theme-accent)] focus:outline-none"
+              className="w-full min-h-[44px] rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2.5 text-sm text-[var(--theme-text)] placeholder:text-[var(--theme-muted)]/60 focus:border-[var(--theme-accent)] focus:outline-none"
             />
           </div>
 
           <div className="sm:col-span-2 flex flex-wrap items-center justify-between gap-3 pt-1">
             <p className="text-xs text-[var(--theme-muted)]">
-              Confidential · Bilingual English/Spanish advisers · Initial scope review
+              Confidential · Bilingual English/Spanish advisers · Written assessment within 24h
             </p>
             <button
               type="submit"
               disabled={status === "sending"}
-              className="rounded-lg bg-[var(--theme-accent)] px-5 py-2.5 text-sm font-bold text-[var(--theme-accent-text)] hover:bg-[var(--theme-accent-hover)] transition-colors cursor-pointer disabled:opacity-50"
+              className="min-h-[44px] w-full sm:w-auto rounded-lg bg-[var(--theme-accent)] px-5 py-2.5 text-sm font-bold text-[var(--theme-accent-text)] hover:bg-[var(--theme-accent-hover)] transition-colors cursor-pointer disabled:opacity-50"
             >
               {status === "sending" ? "Sending..." : monetization.ctaButtonText}
             </button>
