@@ -14,18 +14,18 @@ export interface ThemeConfig {
 }
 
 export const themeConfig: ThemeConfig = {
-  colorScheme: "dark",
-  bgBase: "#080C14",
-  surface: "#0F1624",
-  surfaceHover: "#172136",
-  surfaceElevated: "#1E293B",
-  accent: "#D4AF37",
-  accentHover: "#B89328",
-  accentText: "#080C14",
-  textPrimary: "#F8FAFC",
-  textMuted: "#94A3B8",
-  badgeSuccess: "#93C5FD",
-  borderSubtle: "rgba(255,255,255,0.10)",
+  colorScheme: "light",
+  bgBase: "#FFFFFF",
+  surface: "#F8FAFC",
+  surfaceHover: "#F1F5F9",
+  surfaceElevated: "#FFFFFF",
+  accent: "#8A6108",
+  accentHover: "#714E05",
+  accentText: "#FFFFFF",
+  textPrimary: "#0F172A",
+  textMuted: "#475569",
+  badgeSuccess: "#8A6108",
+  borderSubtle: "#E2E8F0",
 };
 
 export function getThemeCssVars(): Record<string, string> {
