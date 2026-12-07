@@ -1233,6 +1233,529 @@ export const nichePages: NichePageData[] = [
       "blog/spanish-inheritance-tax-uk-residents-double-taxation",
     ],
   },
+  {
+    slug: "blog/spain-inheritance-tax-spouse-andalusia-rules",
+    title: "Spain Inheritance Tax for Spouses in Andalusia: 2026 Non-Resident Rules",
+    metaDescription:
+      "Is there inheritance tax in Spain for a surviving spouse? Learn how Andalusia's €1,000,000 Group II allowance, 99% bonification, and usufructo rules protect non-resident spouses.",
+    kicker: "Spouse & Partner Rules · Andalusia ISD 2026",
+    h1: "Spain inheritance tax for spouses in Andalusia: €1M allowance, 99% relief & usufructo",
+    keyMetricBadge: "€0 up to €1M per spouse · 99% relief above €1M",
+    directAnswer:
+      "Yes, Spain levies inheritance tax (ISD), though rules vary sharply by region. In Andalusia, a surviving spouse or registered civil partner (pareja de hecho) sits in Group II, receiving a €1,000,000 allowance plus a 99% bonification above €1,000,000 — even as a non-resident. Unregistered partners pay Group IV rates, while a surviving spouse inheriting a life usufructo lowers taxable share further.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Home", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      {
+        label: "Spain Inheritance Tax for Spouses",
+        href: "/blog/spain-inheritance-tax-spouse-andalusia-rules/",
+      },
+    ],
+    showCalculator: true,
+    serviceOffer: homePageData.serviceOffer,
+    comparisonTable: {
+      caption:
+        "Andalusia Inheritance Tax for a Surviving Spouse or Partner (2026 Non-Resident Scenarios)",
+      headers: [
+        "Relationship & Legal Structure",
+        "ISD Group",
+        "Personal Allowance",
+        "99% Bonification?",
+        "Tax on €750k Inherited Share",
+        "Tax on €1.5M Inherited Share",
+      ],
+      rows: [
+        {
+          cells: [
+            "Married Spouse (Andalusia law elected)",
+            "Group II",
+            "€1,000,000",
+            "Yes (99% off quota)",
+            "€0",
+            "~€1,080",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: [
+            "Registered Civil Partner (Pareja de Hecho)",
+            "Group II",
+            "€1,000,000",
+            "Yes (99% off quota)",
+            "€0",
+            "~€1,080",
+          ],
+        },
+        {
+          cells: [
+            "Spouse taking Life Usufructo (age 69 = 20% value)",
+            "Group II",
+            "€1,000,000",
+            "Yes (99% off quota)",
+            "€0 (tax base €150k)",
+            "€0 (tax base €300k)",
+          ],
+        },
+        {
+          cells: [
+            "Unmarried Partner (NOT formally registered)",
+            "Group IV",
+            "€0",
+            "No (2.0x–2.2x)",
+            "~€335,000–€369,000",
+            "~€725,000–€798,000",
+          ],
+        },
+      ],
+      footnote:
+        "Assumes Modelo 650 is filed on time electing Andalusia regional rules. Unregistered cohabiting partners without official pareja de hecho or equivalent foreign civil partnership registration are treated as legal strangers (Group IV).",
+    },
+    sections: [
+      {
+        heading: "Is there inheritance tax in Spain for a surviving spouse?",
+        paragraphs: [
+          "Unlike the UK — where assets passing between married spouses or civil partners are normally 100% exempt from Inheritance Tax — Spain does not grant a blanket national spouse exemption. Instead, Impuesto sobre Sucesiones y Donaciones (ISD) is calculated per heir, and each Autonomous Community sets its own allowances and reductions.",
+          "Under default Spanish State rules, a spouse receives only €15,956.87. However, because non-resident heirs (both EU and non-EU, including UK, US, and Swiss residents) are legally entitled to apply the regional law where the highest-value Spanish asset is located, spouses inheriting property on the Costa del Sol benefit from Andalusia's far more generous regime.",
+        ],
+        bullets: [
+          "Married spouses sit in Group II and receive a €1,000,000 personal reduction per spouse in Andalusia.",
+          "Any inherited share above €1,000,000 receives a 99% bonification off the calculated tax quota, reducing the effective marginal rate above €1M to roughly 0.07%–0.26%.",
+          "On jointly owned Spanish property (50/50 title), only the deceased spouse's 50% share enters the Spanish inheritance estate — meaning a €1.8M Marbella villa has a €900,000 deceased share, yielding €0 Andalusian ISD.",
+        ],
+      },
+      {
+        heading: "Registered civil partners vs unmarried cohabiting partners",
+        paragraphs: [
+          "Andalusia treats registered civil partners (pareja de hecho inscrita en el Registro de Parejas de Hecho de Andalucía, or an equivalent EU/foreign statutory civil partnership properly apostilled and proven) identically to married spouses in Group II.",
+        ],
+        bullets: [
+          "Formal marriage or statutory civil registration must exist prior to death to claim the €1,000,000 Group II allowance and 99% bonification.",
+          "Long-term cohabiting partners who never married or registered a civil partnership fall into Group IV — receiving €0 allowance, no 99% relief, and a 2.0x–2.2x multiplier.",
+          "Before buying or holding Andalusian property as an unmarried couple, registering as pareja de hecho (or marrying) eliminates the single largest tax trap in Spanish succession.",
+        ],
+      },
+      {
+        heading: "Usufructo vs bare ownership (nuda propiedad): how the 89-minus-age rule works",
+        paragraphs: [
+          "Many Spanish and cross-border wills leave the surviving spouse a life interest (usufructo vitalicio) in the Andalusian home while passing bare ownership (nuda propiedad) directly to the children. Spanish ISD values a life usufructo using the statutory formula: 89 minus the spouse's age at death, expressed as a percentage (capped at a 70% maximum and 10% minimum).",
+        ],
+        bullets: [
+          "If a spouse aged 69 inherits a life usufructo over a €1,500,000 deceased share, the usufructo is valued at 20% (89 − 69 = 20%), or €300,000 — well inside the €1,000,000 Group II threshold (€0 tax).",
+          "The remaining 80% bare ownership (€1,200,000) passes to the children, each receiving their own separate €1,000,000 Andalusia allowance and 99% bonification.",
+          "Crucially, when the surviving spouse later passes away, consolidating bare ownership into full ownership for the children only triggers tax on the extinguished usufructo percentage — preventing double taxation of the full property value in high-value estates.",
+        ],
+      },
+      {
+        heading: "Why non-resident spouses still must file Modelo 650 within 6 months",
+        paragraphs: [
+          "Even when a surviving spouse's Andalusian inheritance tax liability is €0, filing Modelo 650 before the 6-month deadline is mandatory to unlock frozen Spanish bank accounts and update the Land Registry title.",
+        ],
+        bullets: [
+          "The €1,000,000 allowance and 99% bonification are not automatic unless the Modelo 650 return explicitly elects Andalusia regional legislation.",
+          "Do not overlook municipal Plusvalía Municipal (IIVTNU) at the local town hall: unlike ISD, Plusvalía does not grant a €1,000,000 spouse exemption, although some Andalusian municipalities offer modest primary-residence rebates for resident spouses.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Do UK-resident spouses qualify for Andalusia's €1,000,000 allowance after Brexit?",
+        answer:
+          "Yes. Following Spanish Supreme Court rulings and Spain's 2021 anti-fraud law alignment, non-EU residents — including UK, US, Canadian, and Swiss spouses — have the exact same statutory right as Spanish and EU residents to elect Andalusia regional ISD allowances and the 99% bonification on Modelo 650.",
+      },
+      {
+        question: "If a Spanish home is in joint names, does the surviving spouse pay tax on 100% of it?",
+        answer:
+          "No. Unlike UK joint tenancy with automatic right of survivorship, Spanish deeds register each co-owner's specific share (typically 50% each). On the first death, only the deceased spouse's 50% share is inherited and declared on Modelo 650.",
+      },
+      {
+        question: "Does a spouse pay Plusvalía Municipal when inheriting in Andalusia?",
+        answer:
+          "Usually yes, if the inherited asset includes urban land and gained value since the deceased's original purchase. Municipal Plusvalía has no €1,000,000 exemption and must be declared at the local Costa del Sol town hall within 6 months (extendable to 12 months).",
+      },
+      {
+        question: "Can a spouse elect Andalusia rules if they only inherit a Spanish bank account?",
+        answer:
+          "Yes. If the deceased's highest-value Spanish asset — including sole or joint Spanish bank balances — is held at a branch or real estate located in Andalusia, non-resident spouses apply Andalusia's €1,000,000 allowance and 99% bonification.",
+      },
+    ],
+    relatedSlugs: [
+      "guides/99-percent-bonification-andalusia-expats",
+      "blog/inheriting-property-spain-non-resident-rates-guide",
+      "blog/spanish-inheritance-tax-uk-residents-double-taxation",
+    ],
+  },
+  {
+    slug: "blog/spain-inheritance-tax-by-region-andalusia-vs-madrid",
+    title: "Spain Inheritance Tax by Region (2026): Andalusia vs Madrid, Valencia & Foreign Assets",
+    metaDescription:
+      "Compare Spain inheritance tax by region for non-residents in 2026: Andalusia vs Madrid, Valencia, and Catalonia, plus how Spain taxes Spanish-situs vs foreign assets.",
+    kicker: "Regional Comparison · Andalusia vs Madrid 2026",
+    h1: "Spain inheritance tax by region: Andalusia vs Madrid, Valencia & foreign assets",
+    keyMetricBadge: "Andalusia €1M + 99% relief · Spanish-situs assets only",
+    directAnswer:
+      "Spanish inheritance tax varies dramatically by region, and non-residents only pay tax on Spanish-situs assets rather than worldwide estates. When the highest-value Spanish asset is in Andalusia, non-resident Group I and II heirs get a €1,000,000 allowance plus 99% relief, compared with Madrid's 99% bonification (with €15,957–€16,000 base allowances), Valencia's 99% Group I/II relief, and Catalonia's tiered €100,000 allowances and sliding-scale bonifications.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Home", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      {
+        label: "Spain Inheritance Tax by Region",
+        href: "/blog/spain-inheritance-tax-by-region-andalusia-vs-madrid/",
+      },
+    ],
+    showCalculator: true,
+    serviceOffer: homePageData.serviceOffer,
+    comparisonTable: {
+      caption:
+        "Spain Inheritance Tax by Region for Non-Resident Heirs (2026 Comparison)",
+      headers: [
+        "Spanish Region / Regime",
+        "Group I/II Base Allowance",
+        "Group I/II Bonification",
+        "Group III (Siblings) Relief",
+        "Est. ISD on €600k Share (Child)",
+      ],
+      rows: [
+        {
+          cells: [
+            "Andalusia (Costa del Sol, Málaga, Cádiz)",
+            "€1,000,000 per heir",
+            "99% above €1,000,000",
+            "€7,993 allowance; no bonification",
+            "€0",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: [
+            "Madrid",
+            "€16,000 (Group II) / €16,000–€48k (Group I)",
+            "99% off quota (Group I & II)",
+            "25% (siblings) / 50% (expanded reform)",
+            "~€1,250",
+          ],
+        },
+        {
+          cells: [
+            "Valencia (Alicante, Costa Blanca)",
+            "€100,000",
+            "99% off quota (Group I & II)",
+            "No general Group III bonification",
+            "~€950",
+          ],
+        },
+        {
+          cells: [
+            "Catalonia (Barcelona, Costa Brava)",
+            "€100,000 (spouse/child)",
+            "Sliding scale: 99% spouse; ~60%→20% child",
+            "€8,000 allowance; no bonification",
+            "~€34,000–€52,000",
+          ],
+        },
+        {
+          cells: [
+            "State Default (if regional law NOT elected)",
+            "€15,957",
+            "0% (none)",
+            "€7,993 allowance; 1.5882x+",
+            "~€132,000",
+          ],
+        },
+      ],
+      footnote:
+        "Illustrative estimates for an adult child (Group II) inheriting a €600,000 net share. Regional allowances and bonifications are subject to statutory Autonomous Community legislation and proper election on Modelo 650.",
+    },
+    sections: [
+      {
+        heading: "How non-residents qualify for regional Spanish inheritance tax rules",
+        paragraphs: [
+          "Spain's 17 Autonomous Communities (Comunidades Autónomas) set their own ISD reductions, tax scales, and bonifications. Historically, non-residents were forced onto the punitive State scale until the European Court of Justice (Case C-127/12) and Spain's Supreme Court extended regional tax rights to all EU and non-EU heirs.",
+        ],
+        bullets: [
+          "When both the deceased and the heir live outside Spain, the applicable regional law is the Autonomous Community where the highest total value of Spanish assets is located.",
+          "If a non-resident owns a €950,000 villa in Marbella (Andalusia) and a €120,000 flat in Madrid, Andalusia's regional law governs the entire Spanish estate on Modelo 650.",
+          "If a non-resident owns NO assets in Spain (other than a minor Spanish bank account), the region holding the highest-value Spanish asset still determines the regional tax regime.",
+        ],
+      },
+      {
+        heading: "Andalusia vs Madrid, Valencia, and Catalonia in 2026",
+        paragraphs: [
+          "While Madrid pioneered the 99% ISD bonification in Spain, Andalusia goes one step further for Group I and II heirs (spouses, children, grandchildren, parents) by combining a €1,000,000 tax-free personal allowance with a 99% reduction above €1,000,000.",
+        ],
+        bullets: [
+          "Andalusia: €0 tax up to €1,000,000 per Group I/II heir, and only ~0.2% effective tax on the excess above €1,000,000 — making it Spain's lowest-tax region for estates up to €1M per heir.",
+          "Madrid: Applies a 99% bonification from the first euro above a modest ~€16,000 personal allowance (around 1% of the gross quota, or roughly €1,250 on a €600k share), and additionally offers a 25%–50% bonification for siblings, nieces, and nephews (Group III) where Andalusia grants none.",
+          "Valencia: Reinstated a 99% Group I/II bonification above a €100,000 allowance, keeping close parity with Madrid for direct family.",
+          "Catalonia: Remains significantly higher for children and wider relatives because its Group II child bonification tapers down sharply as the inherited share rises.",
+        ],
+      },
+      {
+        heading: "Foreign assets vs Spanish-situs assets: what Spain actually taxes",
+        paragraphs: [
+          "One of the most frequent worries in Google searches is whether inheriting a Spanish holiday home exposes foreign bank accounts, UK pensions, or overseas property to Spanish Inheritance Tax. The answer depends strictly on the tax residence of the individual heir.",
+        ],
+        bullets: [
+          "Non-resident heirs (obligación real): If you are tax-resident in the UK, Ireland, Scandinavia, Germany, or the US, Spain taxes ONLY Spanish-situs assets (Spanish real estate, Spanish bank balances, Spanish company shares, or Spanish vehicles). Foreign assets are completely outside Spanish ISD.",
+          "Spanish tax-resident heirs (obligación personal): If the heir lives in Spain for more than 183 days a year (Spanish tax resident), Spain taxes their worldwide inheritance — including UK or overseas property and accounts — even if the deceased lived abroad, with foreign tax credit relief for inheritance tax paid abroad.",
+          "Even when non-residents declare only Spanish assets on Modelo 650, AEAT checks pre-existing Spanish wealth (patrimonio preexistente en España) to verify whether any Group III/IV wealth multiplier applies.",
+        ],
+      },
+      {
+        heading: "What if the deceased was resident in Spain, or left assets in two regions?",
+        paragraphs: [
+          "Connecting factors flip if either party was Spanish tax-resident at the date of death:",
+        ],
+        bullets: [
+          "Deceased Spanish resident (say in Málaga) + non-resident UK child: Andalusia regional rules apply because the deceased's habitual residence over the preceding 5 years was Andalusia.",
+          "Deceased non-resident + Spanish assets split between Andalusia and Madrid: whichever region holds more than 50% of the gross Spanish asset value sets the regional ISD law for the non-resident heir.",
+          "Filing is always submitted electronically to AEAT's National Tax Office (ONGT) in Madrid whenever the heir is non-resident, even when electing Andalusia's regional legislation.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Why does Andalusia beat Madrid for most non-resident families inheriting under €1M?",
+        answer:
+          "Andalusia gives each Group I or II heir a full €1,000,000 personal allowance before any tax is calculated, resulting in €0 ISD up to €1M. Madrid taxes from ~€16,000 and then deducts 99%, leaving roughly 1% of the gross quota (~€1,250 on €600k or ~€3,100 on €1M).",
+      },
+      {
+        question: "Which region is better if a sibling, niece, or nephew inherits in Spain?",
+        answer:
+          "Madrid is significantly cheaper for Group III heirs (siblings, nieces, nephews, aunts, uncles) because Madrid grants a Group III bonification (expanded to 50% in Madrid's regional reform), whereas Andalusia offers no bonification for Group III or Group IV.",
+      },
+      {
+        question: "Does a non-resident UK heir have to list UK property or ISAs on Spain's Modelo 650?",
+        answer:
+          "No. Non-resident heirs are taxed under obligación real and only declare assets located in Spain (Spanish real estate, Spanish bank accounts, Spanish vehicles, or Spanish investments). Foreign assets are excluded from Spanish Modelo 650.",
+      },
+      {
+        question: "What happens if an adviser accidentally files Modelo 650 under State rules instead of Andalusia?",
+        answer:
+          "The heir is charged punitive State rates (€15,957 allowance and no 99% relief). Fortunately, heirs can file a formal rectification claim (rectificación de autoliquidación) within 4 years of the deadline to recover the overpaid tax plus statutory interest.",
+      },
+    ],
+    relatedSlugs: [
+      "guides/99-percent-bonification-andalusia-expats",
+      "blog/inheriting-property-spain-non-resident-rates-guide",
+      "guides/uk-irish-scandinavian-heirs-spain",
+    ],
+  },
+  {
+    slug: "blog/inheriting-property-spain-non-resident-rates-guide",
+    title: "Inheriting Property in Spain: 2026 Non-Resident Tax Rates, Multipliers & Calculator",
+    metaDescription:
+      "Complete 2026 guide to Spain inheritance tax rates when inheriting property as a non-resident or UK resident: Andalusia 7%–26% scale, State 7.65%–34% scale, multipliers, and calculator.",
+    kicker: "Rates & Multipliers · Step-by-Step Guide 2026",
+    h1: "Inheriting a property in Spain: non-resident tax rates, multipliers & calculator",
+    keyMetricBadge: "7%–26% Andalusia scale · 99% relief for Group I/II",
+    directAnswer:
+      "Inheriting property in Spain as a non-resident triggers Impuesto sobre Sucesiones y Donaciones (ISD) on a progressive scale from 7% to 26% in Andalusia (7.65% to 34% under State rules), multiplied by 1.0x to 2.2x depending on relationship group and pre-existing wealth. For Andalusia properties, Group I and II heirs pay €0 up to €1,000,000 per heir and ~0.2% effective tax above that.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Home", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      {
+        label: "Inheriting Property in Spain: Rates & Guide",
+        href: "/blog/inheriting-property-spain-non-resident-rates-guide/",
+      },
+    ],
+    showCalculator: true,
+    serviceOffer: homePageData.serviceOffer,
+    comparisonTable: {
+      caption:
+        "Andalusia Progressive ISD Tax Brackets & Relationship Multipliers (2026)",
+      headers: [
+        "Net Taxable Base Bracket (After Allowance)",
+        "Andalusia Marginal Rate",
+        "State Default Rate (Fallback)",
+        "Group I/II Multiplier",
+        "Group III / Group IV Multiplier",
+      ],
+      rows: [
+        {
+          cells: [
+            "€0 – €7,993.46",
+            "7.00%",
+            "7.65%",
+            "1.0000x (then 99% off)",
+            "1.5882x–1.747x (III) / 2.0x–2.2x (IV)",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: [
+            "€7,993.46 – €23,980.38",
+            "8.00%",
+            "8.50% – 9.35%",
+            "1.0000x (then 99% off)",
+            "1.5882x–1.747x (III) / 2.0x–2.2x (IV)",
+          ],
+        },
+        {
+          cells: [
+            "€23,980.38 – €39,967.30",
+            "9.00%",
+            "10.20% – 11.05%",
+            "1.0000x (then 99% off)",
+            "1.5882x–1.747x (III) / 2.0x–2.2x (IV)",
+          ],
+        },
+        {
+          cells: [
+            "€39,967.30 – €79,934.61",
+            "11.00%",
+            "11.90% – 15.30%",
+            "1.0000x (then 99% off)",
+            "1.5882x–1.747x (III) / 2.0x–2.2x (IV)",
+          ],
+        },
+        {
+          cells: [
+            "€79,934.61 – €159,869.22",
+            "14.00%",
+            "16.15% – 18.70%",
+            "1.0000x (then 99% off)",
+            "1.5882x–1.747x (III) / 2.0x–2.2x (IV)",
+          ],
+        },
+        {
+          cells: [
+            "€159,869.22 – €398,777.08",
+            "18.00%",
+            "21.25% – 25.50%",
+            "1.0000x (then 99% off)",
+            "1.5882x–1.747x (III) / 2.0x–2.2x (IV)",
+          ],
+        },
+        {
+          cells: [
+            "€398,777.08 – €797,554.15",
+            "22.00%",
+            "29.75%",
+            "1.0000x (then 99% off)",
+            "1.5882x–1.747x (III) / 2.0x–2.2x (IV)",
+          ],
+        },
+        {
+          cells: [
+            "Over €797,554.15",
+            "26.00%",
+            "34.00%",
+            "1.0000x (then 99% off)",
+            "1.5882x–1.747x (III) / 2.0x–2.2x (IV)",
+          ],
+        },
+      ],
+      footnote:
+        "Group I/II heirs (spouses, children, parents) deduct €1,000,000 per heir before entering the Andalusia scale above, then receive a 99% bonification on the resulting quota. Group III (€7,993 allowance) and Group IV (€0 allowance) do not receive the 99% bonification.",
+    },
+    sections: [
+      {
+        heading: "How Spain inheritance tax rates work in 2026",
+        paragraphs: [
+          "Unlike UK Inheritance Tax — which applies a flat 40% rate to the whole estate above the nil-rate band before assets are distributed — Spanish ISD taxes each beneficiary individually on the net value they receive.",
+          "In Andalusia, the progressive scale starts at 7% and rises across 8 brackets to a top marginal rate of 26% (compared with 7.65% to 34% under default State law). Before applying the scale, each heir deducts their personal relationship allowance (€1,000,000 for Group I/II, €7,993.46 for Group III, €0 for Group IV).",
+        ],
+        bullets: [
+          "Step 1 — Net Share: Start with the property's fiscal value (at least Catastro Valor de Referencia) plus 3% household contents (ajuar doméstico) where applicable, minus Spanish mortgages, unpaid IBI, and funeral costs.",
+          "Step 2 — Personal Allowance: Subtract €1,000,000 per Group I/II heir in Andalusia. If your net share is €1,000,000 or less, your taxable base is €0.",
+          "Step 3 — Scale & Multiplier: Apply the 7%–26% progressive brackets to any excess, then multiply by the relationship/wealth coefficient (1.0x for Group I/II, 1.5882x–1.747x+ for Group III, 2.0x–2.2x+ for Group IV).",
+          "Step 4 — Regional Bonification: Group I and II heirs deduct 99% of the final tax quota in Andalusia.",
+        ],
+      },
+      {
+        heading: "Understanding the wealth and relationship multipliers (Groups I–IV)",
+        paragraphs: [
+          "After calculating the gross progressive quota (cuota íntegra), Spanish ISD multiplies that figure by a coefficient based on two factors: how closely related you are to the deceased, and your pre-existing net wealth in Spain.",
+        ],
+        bullets: [
+          "Group I (children under 21) and Group II (children 21+, spouses, registered partners, parents): 1.0x multiplier in Andalusia, plus €1,000,000 allowance and 99% bonification.",
+          "Group III (siblings, nieces, nephews, aunts, uncles, in-laws): 1.5882x multiplier (rising to 1.747x+ if pre-existing Spanish wealth exceeds €402,678), with only €7,993.46 allowance and NO 99% relief.",
+          "Group IV (unmarried unregistered partners, stepchildren outside Group II rules, cousins, friends): 2.0x multiplier (rising to 2.2x+ with higher Spanish wealth), €0 allowance, and NO 99% relief — effective rates can exceed 52%.",
+        ],
+      },
+      {
+        heading: "Example calculation for a UK resident inheriting a property in Spain",
+        paragraphs: [
+          "Suppose two UK-resident adult children inherit a Marbella villa valued at €1,600,000 with no mortgage (€800,000 each), or one UK-resident child inherits a €1,400,000 property alone:",
+        ],
+        bullets: [
+          "Two children inheriting €800,000 each: Each child deducts €1,000,000, leaving €0 taxable base and €0 Spanish ISD (only municipal Plusvalía and notary/registry fees apply).",
+          "One child inheriting €1,400,000 alone: Deducts €1,000,000 → €400,000 taxable base → ~€74,000 gross Andalusia quota → 1.0x multiplier → 99% bonification reduces Spanish ISD to roughly €740.",
+          "One sibling or unregistered partner inheriting €400,000: Without Group I/II protection, the tax bill escalates into €125,000–€180,000+, making lifetime estate planning essential.",
+        ],
+      },
+      {
+        heading: "Other costs when inheriting property in Spain besides ISD",
+        paragraphs: [
+          "Even when your Andalusia ISD calculator result shows €0, non-resident heirs should budget for statutory transfer and local costs before the property can be registered or sold:",
+        ],
+        bullets: [
+          "Plusvalía Municipal (IIVTNU): Town hall land-value appreciation tax, typically €1,200–€9,500 on Costa del Sol properties depending on holding period.",
+          "Notary, Land Registry & Legal Fees: Usually €2,400–€5,500 for a standard uncontested estate, including NIE applications, translations, and Modelo 650 filing.",
+          "UK IHT Interaction: UK-domiciled estates remain assessable to 40% UK Inheritance Tax on worldwide assets above £325,000 (or £500,000 with residence nil-rate band), though Spanish ISD paid qualifies for HMRC Unilateral Relief.",
+        ],
+      },
+    ],
+    howTo: {
+      title: "How to calculate and pay Spanish inheritance tax when inheriting property",
+      totalTimeIso: "P150D",
+      steps: [
+        {
+          name: "Check the Catastro Valor de Referencia and debts",
+          text: "Confirm the official tax reference value of the Spanish property (or certified market appraisal if planning an immediate resale) and deduct any Spanish mortgage or funeral bills.",
+          duration: "P14D",
+        },
+        {
+          name: "Confirm your ISD Group and obtain Spanish NIEs",
+          text: "Verify whether each beneficiary qualifies for Group I/II, III, or IV, and obtain Spanish NIE tax numbers for all non-resident heirs.",
+          duration: "P30D",
+        },
+        {
+          name: "Calculate ISD using Andalusia's scale and 99% relief",
+          text: "Run each heir's share through the calculator above, deducting the €1,000,000 Group I/II allowance and applying the 99% bonification.",
+          duration: "P7D",
+        },
+        {
+          name: "Sign the Notary Deed and file Modelo 650 within 6 months",
+          text: "Execute the Deed of Acceptance before a Spanish notary, submit Modelo 650 to AEAT ONGT electing Andalusia regional law, pay town hall Plusvalía, and register title.",
+          duration: "P90D",
+        },
+      ],
+    },
+    faqs: [
+      {
+        question: "How accurate is an online UK-resident Spanish inheritance tax calculator?",
+        answer:
+          "A calculator using Andalusia's 7%–26% scale, €1,000,000 Group I/II allowance, and 99% bonification provides an accurate baseline for each heir's share. Final figures on Modelo 650 also factor in the 3% household contents rule (ajuar doméstico), deductible Spanish debts, and any life usufructo split.",
+      },
+      {
+        question: "What is the 3% household contents (ajuar doméstico) rule in Spain?",
+        answer:
+          "Spanish tax law automatically adds 3% of the deceased's net estate value to represent furniture and personal chattels, though Supreme Court case law restricts this 3% surcharge to assets intended for personal use rather than financial investments or rental real estate.",
+      },
+      {
+        question: "Can a Spanish mortgage reduce the taxable inheritance value of a property?",
+        answer:
+          "Yes. Any outstanding mortgage balance secured on the Spanish property at the date of death (supported by a bank certificate) is deductible from the property's value before calculating each heir's net share.",
+      },
+      {
+        question: "Do I pay Spanish inheritance tax if I sell the inherited property immediately?",
+        answer:
+          "Yes — Modelo 650 inheritance tax and municipal Plusvalía must be settled to register the heirs' title before a sale can complete. However, if Group I/II heirs declare a realistic market probate value within their €1,000,000 allowance, they pay €0 ISD and minimise 19% Spanish Capital Gains Tax on the resale.",
+      },
+    ],
+    relatedSlugs: [
+      "calculator/andalusia-inheritance-tax-non-residents",
+      "blog/spain-inheritance-tax-spouse-andalusia-rules",
+      "blog/spain-inheritance-tax-by-region-andalusia-vs-madrid",
+    ],
+  },
 ];
 
 export function getPageBySlug(slug: string): NichePageData | undefined {
