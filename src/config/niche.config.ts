@@ -105,5 +105,6 @@ export const nicheConfig = {
     { label: "Modelo 650", href: "/guides/modelo-650-non-resident-deadlines-penalties/" },
     { label: "UK & EU Heirs", href: "/guides/uk-irish-scandinavian-heirs-spain/" },
     { label: "Marbella", href: "/areas/marbella/" },
+    { label: "Blog", href: "/blog/" },
   ],
 };
